@@ -135,7 +135,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const cursor = document.createElement("div");
     cursor.className = "custom-cursor";
-    cursor.innerHTML = '<img src="assets/logo.png" alt="">';
+    cursor.innerHTML = '<img src="assets/logo-sm.png" alt="">';
     document.body.appendChild(cursor);
 
     let mx = window.innerWidth / 2, my = window.innerHeight / 2, cx = mx, cy = my;
@@ -216,7 +216,7 @@ document.addEventListener("DOMContentLoaded", () => {
         `Olá! Sou ${nome} e quero agendar o diagnóstico da minha empresa.`
       );
       setTimeout(() => {
-        window.open(`https://wa.me/5589999857062?text=${waMessage}`, "_blank", "noopener");
+        window.open(`https://wa.me/558981321581?text=${waMessage}`, "_blank", "noopener");
         submitBtn.disabled = false;
         submitBtn.textContent = originalLabel;
       }, 900);

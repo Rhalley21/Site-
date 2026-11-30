@@ -136,3 +136,11 @@ Este projeto foi propositalmente construído **apenas como site público institu
 4. Se o módulo precisar de dados dinâmicos (CRM, RH, login), conecte-o a um banco de dados (ex.: Supabase) separadamente — o site público continuará funcionando de forma independente, como um site estático.
 
 Essa separação garante que o site institucional continue leve, rápido e estável, mesmo depois que os módulos internos forem adicionados.
+
+## 🔄 Atualizações recentes
+
+- **Hero** com retrato único (`assets/pessoa-1-hero.webp` / `.png`), selos "+800 colaboradores impactados" e "Valença do Piauí · PI".
+- **Novas seções:** faixa de impacto, Ecossistema INETRIS, Kit Planejamento Estratégico 2027, citações e bloco do Instagram (estilos em `css/upgrade.css`, script em `js/upgrade.js`).
+- **WhatsApp oficial:** +55 89 8132-1581 (`wa.me/558981321581`), com mensagens prontas por serviço.
+- **SEO:** dados estruturados (schema.org), Open Graph e canonical para `inetris.com.br`.
+- **Desempenho:** logo reduzida (`assets/logo-sm.png`) e retrato em WebP.
